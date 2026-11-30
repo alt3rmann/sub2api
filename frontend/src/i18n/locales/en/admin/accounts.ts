@@ -1,5 +1,12 @@
 export default {
     accounts: {
+      privacyFilter: {
+        private: "Private",
+        trainingOff: "Training off",
+        blocked: "Cloudflare block",
+        failed: "Setting failed"
+      },
+      passthroughPreset: "{model} passthrough",
       title: 'Account Management',
       description: 'Manage AI platform accounts and credentials',
       createAccount: 'Create Account',
@@ -892,6 +899,7 @@ export default {
       interceptWarmupRequestsDesc:
         'When enabled, warmup requests like title generation will return mock responses without consuming upstream tokens',
       headerOverride: {
+        removeRow: "Remove this header",
         title: 'Header Override',
         hint: 'Override same-named request headers on forwarding (case-insensitive)',
         info: 'Applies to outbound requests of this account only: configured headers override client/gateway-generated headers of the same name before forwarding. Auth headers (authorization, x-api-key) and connection-control headers cannot be overridden.',

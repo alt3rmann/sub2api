@@ -1,5 +1,12 @@
 export default {
     accounts: {
+      privacyFilter: {
+        private: "隐私保护",
+        trainingOff: "已关闭训练",
+        blocked: "Cloudflare 拦截",
+        failed: "设置失败"
+      },
+      passthroughPreset: "{model}透传",
       title: '账号管理',
       description: '管理 AI 平台账号和 Cookie',
       createAccount: '添加账号',
@@ -1000,6 +1007,7 @@ export default {
       interceptWarmupRequests: '拦截预热请求',
       interceptWarmupRequestsDesc: '启用后，标题生成等预热请求将返回 mock 响应，不消耗上游 token',
       headerOverride: {
+        removeRow: "删除该请求头",
         title: '请求头覆写',
         hint: '转发时用配置值覆盖同名请求头（不区分大小写）',
         info: '仅对本账号的出站请求生效：配置的请求头会在转发前覆盖客户端/网关生成的同名头。认证头（authorization、x-api-key）与连接控制头不允许覆写。',
